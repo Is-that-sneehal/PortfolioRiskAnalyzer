@@ -10,6 +10,6 @@ public static void main(String[] args) {
   prices.addPrice(BigDecimal.valueOf(118));
 
 
-  System.out.println(prices.getReturns());
+  System.out.println(prices.getVolatality());
 }
 }
