@@ -42,11 +42,16 @@ public BigDecimal getVolatality(){
       squaredSum = squaredSum.add(sqaure);
      }
 
-BigDecimal variance = squaredSum.divide(n,4, RoundingMode.HALF_UP);
+BigDecimal variance = squaredSum.divide(
+    n.subtract(BigDecimal.ONE),
+    4,
+    RoundingMode.HALF_UP
+);
 
     return BigDecimal.valueOf(Math.sqrt(variance.doubleValue()));
 
 
 }
+
 
 }
